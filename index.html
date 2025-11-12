@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Монекс — Продажа поддонов Б/У в Москве</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarNav">
+
+<!-- Хедер -->
+<header>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <img class="navbar-logo" src="images/logo.svg" alt="Лого" style="height: 40px;">
+      <a class="navbar-brand fw-bold text-warning" href="#">Монекс</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a href="#hero" class="nav-link">Главная</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">О нас</a></li>
+          <li class="nav-item"><a href="#products" class="nav-link">Продукция</a></li>
+          <li class="nav-item"><a href="#why" class="nav-link">Преимущества</a></li>
+          <li class="nav-item"><a href="#reviews" class="nav-link">Отзывы</a></li>
+          <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+          <li class="nav-item"><a href="#contacts" class="nav-link">Контакты</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Заголовок -->
+<section id="hero" class="hero d-flex align-items-center">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <h1 class="display-4 fw-bold mb-4">Продажа поддонов <nobr>Б/У</nobr> в Москве</h1>
+        <p class="lead mb-4">Доставка осуществляется крупным оптом в любое удобное время. Гарантия качества и лучшие цены на рынке.</p>
+        <button class="btn btn-warning btn-lg fw-bold" data-bs-toggle="modal" data-bs-target="#orderModal">Заказать звонок</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- О Компании -->
+<section id="about" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title mb-5">О компании</h2>
+    <div class="row g-4 text-center justify-content-between">
+      <div class="col-md-2 col-6">
+        <div class="bg-warning p-3 rounded h-100">
+          <h3 class="fw-bold">10+</h3>
+          <p class="mb-0">лет на рынке</p>
+        </div>
+      </div>
+      <div class="col-md-2 col-6">
+        <div class="bg-warning p-3 rounded h-100">
+          <h3 class="fw-bold">12</h3>
+          <p class="mb-0">складов по ЦФО</p>
+        </div>
+      </div>
+      <div class="col-md-2 col-6">
+        <div class="bg-warning p-3 rounded h-100">
+          <h3 class="fw-bold">24/7</h3>
+          <p class="mb-0">доставка</p>
+        </div>
+      </div>
+      <div class="col-md-2 col-6">
+        <div class="bg-warning p-3 rounded h-100">
+          <h3 class="fw-bold">50+</h3>
+          <p class="mb-0">клиентов</p>
+        </div>
+      </div>
+      <div class="col-md-2 col-6">
+        <div class="bg-warning p-3 rounded h-100">
+          <h3 class="fw-bold">300K+</h3>
+          <p class="mb-0">поддонов в год</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Продукция -->
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="section-title mb-5">Наша продукция</h2>
+    
+    <!-- Табы -->
+    <ul class="nav nav-tabs mb-4" id="productTabs">
+      <li class="nav-item">
+        <a class="nav-link active" data-bs-toggle="tab" href="#used">Б/У поддоны</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#new">Новые поддоны</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" data-bs-toggle="tab" href="#special">Специальные</a>
+      </li>
+    </ul>
+
+    <!-- Содержимое табов -->
+    <div class="tab-content" id="productTabsContent">
+      <div class="tab-pane fade show active" id="used">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="images/1.jpg" class="card-img-top" alt="Поддон 1">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Облегченный поддон 1200x800</h5>
+                <p class="card-text">Грузоподъемность: 650 кг</p>
+                <p class="text-warning fw-bold fs-4">450 ₽</p>
+                <button class="btn btn-warning mt-auto" data-bs-toggle="modal" data-bs-target="#orderModal">Заказать</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="images/2.jpg" class="card-img-top" alt="Поддон 2">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Типовой 1-й сорт 1200x800</h5>
+                <p class="card-text">Грузоподъемность: 1500 кг</p>
+                <p class="text-warning fw-bold fs-4">650 ₽</p>
+                <button class="btn btn-warning mt-auto" data-bs-toggle="modal" data-bs-target="#orderModal">Заказать</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="images/3.jpg" class="card-img-top" alt="Поддон 3">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Типовой 2-й сорт 1200x800</h5>
+                <p class="card-text">Грузоподъемность: 1000 кг</p>
+                <p class="text-warning fw-bold fs-4">550 ₽</p>
+                <button class="btn btn-warning mt-auto" data-bs-toggle="modal" data-bs-target="#orderModal">Заказать</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="new">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="images/4.jpg" class="card-img-top" alt="Новый поддон 1">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Новый поддон EURO</h5>
+                <p class="card-text">Грузоподъемность: 1500 кг</p>
+                <p class="text-warning fw-bold fs-4">850 ₽</p>
+                <button class="btn btn-warning mt-auto" data-bs-toggle="modal" data-bs-target="#orderModal">Заказать</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane fade" id="special">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100">
+              <img src="images/5.jpg" class="card-img-top" alt="Спец поддон">
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Фитосанитарный поддон</h5>
+                <p class="card-text">Для международных перевозок</p>
+                <p class="text-warning fw-bold fs-4">1200 ₽</p>
+                <button class="btn btn-warning mt-auto" data-bs-toggle="modal" data-bs-target="#orderModal">Заказать</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Почему мы -->
+<section id="why" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title mb-5">Почему выбирают нас</h2>
+    <div class="row g-4 text-center">
+      <div class="col-md-3">
+        <div class="p-4">
+          <i class="fa-solid fa-box fa-3x text-warning mb-3"></i>
+          <h5>Наличие товара</h5>
+          <p class="text-muted">Большие складские запасы</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="p-4">
+          <i class="fa-solid fa-handshake fa-3x text-warning mb-3"></i>
+          <h5>Стабильность</h5>
+          <p class="text-muted">Работаем с 2013 года</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="p-4">
+          <i class="fa-solid fa-truck fa-3x text-warning mb-3"></i>
+          <h5>Доставка</h5>
+          <p class="text-muted">По всей России</p>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="p-4">
+          <i class="fa-solid fa-coins fa-3x text-warning mb-3"></i>
+          <h5>Экономичность</h5>
+          <p class="text-muted">Лучшие цены на рынке</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Отзывы -->
+<section id="reviews" class="py-5">
+  <div class="container">
+    <h2 class="section-title mb-5">Отзывы клиентов</h2>
+    
+    <div id="reviewsCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="card text-center">
+                <div class="card-body">
+                  <p class="card-text">"Отличное качество поддонов, быстрая доставка. Работаем с компанией более 5 лет. Рекомендую!"</p>
+                  <h5 class="card-title">Иван Петров</h5>
+                  <p class="text-muted">ООО "Логистик"</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <div class="card text-center">
+                <div class="card-body">
+                  <p class="card-text">"Быстрая обработка заказов, качественный товар. Цены одни из лучших на рынке."</p>
+                  <h5 class="card-title">Мария Сидорова</h5>
+                  <p class="text-muted">ИП Сидоров</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#reviewsCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title mb-5">Часто задаваемые вопросы</h2>
+    
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+            Какие гарантии вы предоставляете?
+          </button>
+        </h2>
+        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Мы предоставляем гарантию на все виды нашей продукции. В случае брака осуществляем замену в течение 14 дней.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+            Какой минимальный заказ?
+          </button>
+        </h2>
+        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Минимальный заказ - от 100 поддонов. Для постоянных клиентов возможны индивидуальные условия.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+            Есть ли доставка в регионы?
+          </button>
+        </h2>
+        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Да, мы осуществляем доставку по всей России. Стоимость и сроки доставки рассчитываются индивидуально.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Контакты -->
+<section id="contacts" class="py-5">
+  <div class="container">
+    <h2 class="section-title mb-5">Свяжитесь с нами</h2>
+    
+    <div class="row">
+      <div class="col-md-6">
+        <form id="contactForm" class="needs-validation" novalidate>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Ваше имя" required>
+            <div class="invalid-feedback">Пожалуйста, введите ваше имя</div>
+          </div>
+          <div class="mb-3">
+            <input type="tel" class="form-control" placeholder="Номер телефона" required>
+            <div class="invalid-feedback">Пожалуйста, введите номер телефона</div>
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email" required>
+            <div class="invalid-feedback">Пожалуйста, введите корректный email</div>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="4" placeholder="Ваше сообщение" required></textarea>
+            <div class="invalid-feedback">Пожалуйста, введите ваше сообщение</div>
+          </div>
+          <button type="submit" class="btn btn-warning btn-lg w-100">Отправить сообщение</button>
+        </form>
+      </div>
+      <div class="col-md-6">
+        <div class="bg-light p-4 rounded">
+          <h5 class="mb-4">Контактная информация</h5>
+          <p><i class="fa-solid fa-phone text-warning me-2"></i> +7 (495) 155-73-97</p>
+          <p><i class="fa-solid fa-envelope text-warning me-2"></i> info@a-pallet.ru</p>
+          <p><i class="fa-solid fa-location-dot text-warning me-2"></i> ООО СТРОЙБРИГ<br> ИНН: 7720484439<br> ОГРН: 1197746616649</p>
+          <p><i class="fa-solid fa-clock text-warning me-2"></i> Пн-Вс с 9:00 до 20:00</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Футер -->
+<footer class="bg-dark text-light py-4">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>Монекс</h5>
+        <p>Продажа поддонов Б/У в Москве и по всей России</p>
+      </div>
+      <div class="col-md-6 text-md-end">
+        <p>© 2025 Монекс. Все права защищены.</p>
+        <div class="social-links">
+          <a href="#" class="text-light me-3"><i class="fa-brands fa-vk"></i></a>
+          <a href="#" class="text-light me-3"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#" class="text-light"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Модальное окно -->
+<div class="modal fade" id="orderModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Заказать обратный звонок</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <form id="callbackForm" novalidate>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Ваше имя" required>
+            <div class="invalid-feedback">Пожалуйста, введите ваше имя</div>
+          </div>
+          <div class="mb-3">
+            <input type="tel" class="form-control" placeholder="Номер телефона" required>
+            <div class="invalid-feedback">Пожалуйста, введите номер телефона</div>
+          </div>
+          <button type="submit" class="btn btn-warning w-100">Заказать звонок</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
